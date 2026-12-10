@@ -1,4 +1,4 @@
-# Java DSA Problems
+# DSA Problems
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
